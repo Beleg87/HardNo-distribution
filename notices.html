@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Licensing and third-party notices</title><style>body{font:1rem/1.6 system-ui;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}nav a{margin-right:1rem}</style></head><body><nav><a href="index.html">Release</a><a href="privacy.html">Privacy</a><a href="notices.html">Notices</a></nav><main><h1>Licensing and third-party notices</h1><p><a href="https://github.com/Beleg87/HardNo-distribution/releases/download/v0.8.0/hardno-source-0.8.0.zip">Download full corresponding source (ZIP)</a></p><pre># HN! licensing scope and third-party notices
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Licensing and third-party notices</title><style>body{font:1rem/1.6 system-ui;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}nav a{margin-right:1rem}</style></head><body><nav><a href="index.html">Release</a><a href="privacy.html">Privacy</a><a href="notices.html">Notices</a></nav><main><h1>Licensing and third-party notices</h1><p><a href="https://github.com/Beleg87/HardNo-distribution/releases/download/v0.10.4/hardno-source-0.10.4.zip">Download full corresponding source (ZIP)</a></p><pre># HN! licensing scope and third-party notices
 
 ## Original code and ownership
 
@@ -35,7 +35,7 @@ Frellwit&#39;s Swedish GPL filter and the existing licensed global sources remai
 
 | Material | Existing terms and retained origin | Treatment |
 | --- | --- | --- |
-| NoSchibsGiven 3.0.2 publisher roots and consent compatibility ideas/adaptations | Copyright (c) 2026 evaildev; [MIT notice](extension/licenses/NoSchibsGiven-MIT.txt), [upstream](https://github.com/evaildev/NoSchibsGiven), operator archive SHA256 `a1ba5bb37070926a6e4e54577b9aaa2daeb4ccfd6e5dd70d25b19ff2b5bda196` | MIT text retained unchanged. `extension/sites.js` is copied publisher data; `extension/compat.js` expressly cites this provenance. Copied NoSchibsGiven material keeps MIT terms; original HN! adapter contributions follow the owner&#39;s AGPL-3.0-only grant. No blanket AGPL ownership header is imposed on either mixed/data file. |
+| NoSchibsGiven 3.0.2 publisher roots and consent compatibility ideas/adaptations | Copyright (c) 2026 evaildev; [MIT notice](extension/licenses/NoSchibsGiven-MIT.txt), [upstream](https://github.com/evaildev/NoSchibsGiven), operator archive SHA256 `a1ba5bb37070926a6e4e54577b9aaa2daeb4ccfd6e5dd70d25b19ff2b5bda196` | MIT text retained unchanged. `extension/sites.js` is copied publisher data; `extension/compat.js` expressly cites this provenance. [Packaged provenance](extension/licenses/noschibsgiven.json) and visible Origins &amp; credits retain the origin; package checks require the upstream roots and adapted runtime files. Copied NoSchibsGiven material keeps MIT terms; original HN! adapter contributions follow the owner&#39;s AGPL-3.0-only grant. No blanket AGPL ownership header is imposed on either mixed/data file. |
 | uBlock Origin Lite procedural runtime and 35 compatibility/media resources | Copyright Raymond Hill and upstream contributors; GPL-3.0-or-later notices remain in the source; [retained GPL text](extension/licenses/GPL-3.0.txt), [runtime/resource pins](extension/vendor/sources.json) | No AGPL header imposed. Existing adaptations and hashes stay recorded; media/binaries keep their upstream terms. |
 | uBlock filtering data | [uAssets](https://github.com/uBlockOrigin/uAssets), selected through uBOL 2026.1103.1743; [data provenance](extension/rules/sources.json) | Existing terms remain. Compiled/generated JSON is not relicensed by the original-code default. |
 | EasyList / EasyPrivacy / EasyList AI Widgets | The EasyList authors (&lt;https://easylist.to/&gt;); [upstream licence](https://easylist.to/pages/licence.html) offers GPL-3.0-or-later or CC-BY-SA-3.0-or-later, subject to file exceptions | GPLv3 option used for the selected material; preserve attribution and inspect any per-file exceptions. |
@@ -204,4 +204,71 @@ their upstream file headers, exact bytes, SHA256, source URL and selected GPL gr
 in `src/catalog` and `extension/catalog/baseline.json`. Custom subscriptions are user
 choices and are not silently assigned HN! ownership. Admitted cookie-notice actions
 do not establish consent refusal; consent/storage setters remain excluded.
+
+## International modules (0.9)
+
+The default license of HN!&#39;s original code remains AGPL-3.0-only, copyright
+2026 Ole Jacob Friberg, published by Friberg Interactive Studio. These components
+retain their own licenses and ownership:
+
+- Consent-O-Matic, revision `8ca8500d26434c586039e126ad091e1bfccd205d`:
+  MIT; copyright Janus Bager Kristensen, Rolf Bagge and CAVI, Aarhus University.
+  Selected CMP detection identifiers were adapted; its configurable engine,
+  acceptance actions and consent toggles are not installed. The complete original
+  MIT notice and selected original rule files are retained.
+- DuckDuckGo Autoconsent, revision `2ecb9be36a5514ae3c6ebba4edd4a7c1b03116c6`:
+  MPL-2.0. `extension/refusal-api.js` adapts only the Didomi
+  `setUserDisagreeToAll()` and Usercentrics `denyAllConsents()` call paths.
+  It remains an identified MPL Source Code Form with HN! modifications marked.
+  The exact original snippets, rule files and complete MPL are included in the
+  complete source archive. No selected file bears an Exhibit B incompatibility
+  notice. MPL 2.0 section 3.3 permits the combination with this AGPL larger work;
+  recipients retain access to the MPL-covered source under the MPL. The complete
+  consent engine, close-CMP fallback and acceptance paths are not installed.
+- EasyList Germany, Dutch, Italy and China: GPL-3.0-or-later option selected
+  under their individual notices linking EasyList&#39;s licensing policy, archived
+  with its hash. HN! retains the exact editable data and pinned preferred-source
+  archives. Dutch and Italian baselines are explicitly labelled HN! source
+  assemblies; China uses the complete upstream editable list. They are not
+  represented as byte-identical official compiled feeds. Source includes are
+  fixed and reviewed; unknown, missing or nested includes fail closed. FOP.py in
+  these upstream archives is separately retained GPL-3.0-or-later code, copyright
+  2011 Michael; HN! neither executes nor relicenses it.
+- AdGuard Spanish/Portuguese and Japanese: GPL-3.0 under the actual list notices
+  pointing to AdguardFilters/LICENSE. The precise registry data revision and
+  selected preferred AdguardFilters source capsule are retained. The capsule preserves each selected file byte for byte and excludes unselected third-party data. The registry&#39;s LGPL
+  infrastructure license is not used as blanket permission for filter data.
+- AdGuard original French sections, revision
+  `36cd798b94a8ad2a215a67b1387bef59134bea61`: GPL-3.0 under the
+  same-revision upstream `LICENSE`. HN!&#39;s `french-original` subscription assembles
+  nine original `FrenchFilter/sections` files, retaining their exact editable
+  bytes and a twelve-file preferred-source capsule. It excludes Liste FR and the
+  combined FiltersRegistry filter 16 feed. Daily updates verify the original
+  license hash and require review for new file-specific notices; ambiguous
+  downloads retain last-good protection. The GPL remains the upstream license,
+  not AGPL ownership assigned to HN! See `docs/FRENCH_FILTER_LICENSING.md`.
+- ABPindo: GPL-3.0-or-later option selected; upstream author attribution and dual
+  license notices remain in the original root/subscription source archive.
+- ABPVN: GPLv3, under the current upstream file and repository notices.
+- List-KR: GPL-3.0-only, AdGuard data variant. The npm release&#39;s gitHead matches
+  the retained preferred-source revision. Both the integrity-verified original
+  npm archive and source archive are included; executable rules remain excluded.
+- uBlock Cookie Notices: GPLv3. Only the admitted desktop declarative subset is
+  available. The retained uAssets source capsule excludes unrelated third-party datasets and preserves selected file hashes/notices. Conditional branches are evaluated against reviewed capabilities;
+  scriptlets/click/cookie setters are excluded with source-attributed omissions.
+  Hiding is never evidence of consent refusal. This subset does not promise the
+  complete upstream product&#39;s companion-list coverage.
+
+Exact revisions, URLs, SHA-256 values and source variants:
+`src/international/pins.json`. All new regional subscriptions start disabled and
+without automatic approval. Coverage qualification is recorded separately.
+French Liste FR and combined French feeds remain excluded while their specific
+CC-BY-SA 3.0 treatment is unresolved. AdGuard Chinese remains an unqualified
+alternative, not automatically stacked with EasyList China. Custom-licensed
+Nordic data remains excluded; HN!&#39;s Norwegian/Danish conditions and licensed
+Swedish sources remain enabled.
+
+No upstream ownership is transferred to the publisher. The original HN! logo
+retains its separate CC BY 4.0 license. These are compliance records for the
+selected material, not a legal warranty covering every future upstream change.
 </pre></main></body></html>
