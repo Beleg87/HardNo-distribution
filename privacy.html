@@ -7,8 +7,11 @@ URLs, cookies or sign-in information.
 
 Automatic filter-data updates are on by default, with a configurable interval
 (default daily; Chrome sleep/closure may delay checks). HN! downloads selected
-public catalogue text from AdGuard, EasyList, uAssets, Frellwit&#39;s Swedish Filter
-and Peter Lowe, and any HTTPS subscriptions you explicitly add. These downloads
+public catalogue text from AdGuard, EasyList, uAssets, Frellwit&#39;s Swedish Filter,
+Peter Lowe and explicitly selected international sources (ABPindo, ABPVN and
+List-KR), and any HTTPS subscriptions you explicitly add. Reviewed source
+assemblies also fetch GitHub commit/tree or npm release metadata and fixed text files to verify
+the data&#39;s immutable identity. These downloads
 omit credentials and referrers. The provider sees ordinary connection information,
 such as IP address, not a browsing-history report. Source URLs and retained hashes
 are visible in the catalogue. Local-file imports make no provider request.
@@ -53,6 +56,54 @@ holds bounded tab/frame observations: hostname, document ID, status, refusal lab
 short explanation and timestamp. They clear on navigation/tab close and session
 clearing. There is no retained browsing-history log. Preferences are not synced.
 
+International recommendations use browser languages and the current page&#39;s
+declared language locally. No IP geolocation or history is collected. The current
+page-language observation is session-only and clears with its tab/navigation;
+per-source approvals and manual exclusions are persistent preferences included
+in schema-4 backups/profiles/settings links. New sources are not automatically
+approved, and private windows cannot change shared selections or approvals.
+
+Locally bundled CMP adapters may click a verified refusal or call a specifically
+reviewed denial API. A website can save its own refusal record in response. HN!
+never manufactures consent cookies/strings or calls acceptance/generic consent
+setters. Session observations can include adapter identity, revision and reported
+denial evidence; dialog closure does not prove refusal. Separate opaque operation
+IDs prevent replay after uncertain effects or restored documents. These contain
+no hostname/URL and last until tab closure or browser restart, separately for
+regular/private contexts. They are excluded from backups and ordinary diagnostics.
+
+Core protection, consent refusal, privacy and login/BankID recovery remain Free.
+Pro unlocks custom authoring/subscriptions, pickers, profiles, request logging and
+cosmetic profiling. Without Pro, installed custom protection stays; removal, disable,
+undo and essential recovery remain available. A local boolean retains reminder
+dismissal across restarts. Private windows suppress reminders and cannot change it.
+
+HN! Pro costs US$9 once and is sold through Polar, our payment partner. Only a
+deliberate checkout click opens Polar&#39;s own page, without a referrer or added
+browsing information. You give payment details to Polar, and HN! never sees them.
+As the seller we can see your purchase at Polar, including your email address. We use
+it only for the purchase, support and bookkeeping.
+
+Without a license key HN! never contacts Polar. When you unlock Pro, HN! sends
+Polar the key, the public shop and product identifiers, and a device name such as
+&quot;Chrome, Windows&quot;, which appears in your device list at Polar. Polar returns a
+number for this device. About once a week, and when you remove the key, HN! sends
+the key, the identifiers and that number. After a refusal or an unclear answer it checks daily. Polar
+sees normal connection information such as IP address. Nothing about the pages you
+visit is sent. There is no HN! account, merchant secret or developer backend.
+
+The key, the device number and the latest result live in normal-context
+extension-origin IndexedDB. Returned customer names/emails are discarded. Keys and
+eligibility are excluded from backups, profiles, transfer links, ordinary
+diagnostics and reports. Pro does not expire. It stays active while Polar cannot be
+reached, and is withdrawn only after Polar has refused the key on three different
+days, for example after a refund. Removing the key in HN! frees the device at Polar.
+You can also remove devices on your purchase page there.
+Private tools request a fresh non-secret eligibility summary from the regular
+worker through a nonce-only shared extension-storage exchange. They cannot read
+keys or verify/change them and make no licensing network request. A failed fresh
+exchange withholds Pro tools; independent protection and recovery continue.
+
 GPC is on by default with global protection. The Sec-GPC header and page navigator
 value express a do-not-sell-or-share preference; they do not accept consent or
 guarantee a site&#39;s compliance. Reload tabs after changing it. Worker coverage is
@@ -68,7 +119,7 @@ saved site-specific CSS paths persist as preferences and can reveal page structu
 Explicit local profiling may show selectors and timings, but is not continuous
 telemetry and is excluded from shared diagnostics and settings backups.
 
-Settings backup schema 3 includes persistent workspace/filter choices, custom text
+Settings backup schema 4 includes persistent workspace/filter choices, custom text
 subscriptions/rules, privacy switches, site/provider decisions, GPC and saved hiding rules. These files can reveal sites you use; keep them private. Restoring is
 explicit and reviewed and replaces saved preferences, with one previous recovery
 copy kept in local extension storage. Recovery copies are not synced or uploaded.
@@ -115,7 +166,7 @@ Permissions:
   No navigation history is recorded or sent.
 - declarativeNetRequest: request rules.
 - scripting: publisher adapters, locally bundled ad-removal scriptlets and USER-origin CSS.
-- alarms: filter-check scheduling.
+- alarms: filter and saved-key verification scheduling.
 - activeTab: user-initiated matched-rule inspection for the selected tab.
 
 HN! cannot conceal the initial request from its serving website, control
@@ -150,4 +201,4 @@ The public distribution repository hosts policy, notices, release metadata and
 complete matching source ZIPs, not personal settings or diagnostics. Chrome Web
 Store delivery requires owner/tester access to a private listing and normal store
 review. HN! does not store store/GitHub publishing credentials in this repository.
-</pre><p>Private Chrome Web Store access is unconfigured.</p><p><a href="https://github.com/Beleg87/HardNo-distribution/releases/download/v0.8.0/hardno-source-0.8.0.zip">Download full corresponding source (ZIP)</a></p></main></body></html>
+</pre><p>A Chrome Web Store link will be added when available.</p><p><a href="https://github.com/Beleg87/HardNo-distribution/releases/download/v0.10.4/hardno-source-0.10.4.zip">Download full corresponding source (ZIP)</a></p></main></body></html>
